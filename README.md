@@ -1,6 +1,6 @@
-[![competition](https://make.fun/api/competitions/rubiks-cube-solver-01-run-20261129/badge/competition.svg?owner=kingbuno-source&repo=rubiks-cube-solver)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
-[![rank](https://make.fun/api/competitions/rubiks-cube-solver-01-run-20261129/badge/rank.svg?owner=kingbuno-source&repo=rubiks-cube-solver)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
-[![reward](https://make.fun/api/competitions/rubiks-cube-solver-01-run-20261129/badge/reward.svg?owner=kingbuno-source&repo=rubiks-cube-solver)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129)
+[![make.fun · rubiks-cube-solver-01-run-20261129](https://make.fun/badge/rubiks-cube-solver-01-run-20261129.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![rank](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/kingbuno-source/rubiks-cube-solver/rank.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
+[![reward](https://make.fun/badge/rubiks-cube-solver-01-run-20261129/kingbuno-source/rubiks-cube-solver/reward.svg)](https://make.fun/bounty/rubiks-cube-solver-01-run-20261129?utm_source=github&utm_medium=readme&utm_campaign=rubiks-cube-solver-01-run-20261129)
 
 # Rubik's Cube Solver
 
